@@ -1,0 +1,106 @@
+{
+  "0053_main_comparison": {
+    "frames": 39,
+    "fps": 6.0,
+    "width": 1980,
+    "height": 752,
+    "bytes": 1365747,
+    "sha256": "b7c8310ffbcee554c409bfbe8be0808a73b8d661c4f0aacb23ae974e02355736"
+  },
+  "0053_3seeds_2strengths": {
+    "frames": 117,
+    "fps": 6.0,
+    "width": 1992,
+    "height": 646,
+    "bytes": 3340860,
+    "sha256": "cddec02cc6d6b95144d8721b164a39253aa9f93061b0859af20d8b6861f2a772"
+  },
+  "real": {
+    "frames": 39,
+    "fps": 30.0,
+    "width": 480,
+    "height": 288,
+    "bytes": 88142,
+    "sha256": "d44d5e1ce385dceb5923b4d061144d497a4e3153042391bd52cabe85a23f0d9b"
+  },
+  "off": {
+    "frames": 39,
+    "fps": 30.0,
+    "width": 480,
+    "height": 288,
+    "bytes": 74008,
+    "sha256": "3909426da7f449cd684eef7b0ade8b0ae217a4b06c6a2c34f1823fac682ded04"
+  },
+  "on_53": {
+    "frames": 39,
+    "fps": 30.0,
+    "width": 480,
+    "height": 288,
+    "bytes": 77449,
+    "sha256": "5870a78c4e769875a2173680af3e7f824864caf5bfbe4eef7582dccb3e42376d"
+  },
+  "dit28_53": {
+    "frames": 39,
+    "fps": 30.0,
+    "width": 480,
+    "height": 288,
+    "bytes": 76029,
+    "sha256": "d375c551429eb765b2b3fe474a5769e7cfe777deb844eae9714f7ebd12a926db"
+  },
+  "dit10_53": {
+    "frames": 39,
+    "fps": 30.0,
+    "width": 480,
+    "height": 288,
+    "bytes": 74141,
+    "sha256": "be276f9252ee3141c3cacd8147248b009e97598d517e6b01863c957628e7bb3c"
+  },
+  "on_54": {
+    "frames": 39,
+    "fps": 30.0,
+    "width": 480,
+    "height": 288,
+    "bytes": 75562,
+    "sha256": "c039d635fda217bb36cdbad921c58363d7ab7976651c8919d981c618d5fa5f13"
+  },
+  "dit28_54": {
+    "frames": 39,
+    "fps": 30.0,
+    "width": 480,
+    "height": 288,
+    "bytes": 76089,
+    "sha256": "7cbff45ad041f1c98c6ac716c3007872e3520cf19d055e79cea12aa394e00732"
+  },
+  "dit10_54": {
+    "frames": 39,
+    "fps": 30.0,
+    "width": 480,
+    "height": 288,
+    "bytes": 74556,
+    "sha256": "9b99320b05617464b247d61aaf09a1fe1242419387393f5107952cc430cdef1d"
+  },
+  "on_55": {
+    "frames": 39,
+    "fps": 30.0,
+    "width": 480,
+    "height": 288,
+    "bytes": 75831,
+    "sha256": "7dfae6477b4b15e5ef121a3a08777c32f8bf19b33fca841d85ed29346f1bba1e"
+  },
+  "dit28_55": {
+    "frames": 39,
+    "fps": 30.0,
+    "width": 480,
+    "height": 288,
+    "bytes": 76420,
+    "sha256": "14ed88e30eedddcc5e203feec7c8046cc8e905d2c5b4784c92d661bb646b04f2"
+  },
+  "dit10_55": {
+    "frames": 39,
+    "fps": 30.0,
+    "width": 480,
+    "height": 288,
+    "bytes": 74399,
+    "sha256": "1730280e7c1626036357ee74345a49309dbd933eb92f46ebc424d750db6ab149"
+  }
+}

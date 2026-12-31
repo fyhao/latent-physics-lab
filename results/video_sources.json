@@ -1,0 +1,28 @@
+{
+  "source": "Physics-IQ Verified 0053 center take 1. Motamed et al. and Raedsch et al.",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "transformations": "Silent RGB crop and resize, annotated side-by-side comparison at 1/5 speed, model outputs after f089.",
+  "source_file": "task_0018_episode_0001.mp4",
+  "shared_frames": [
+    68,
+    89
+  ],
+  "test_frames": [
+    90,
+    106
+  ],
+  "detail_roi_xyxy": [
+    209,
+    148,
+    441,
+    264
+  ],
+  "seeds": [
+    53,
+    54,
+    55
+  ],
+  "main_seed": 53,
+  "main_strength": 0.28,
+  "secondary_strength": 0.1
+}
